@@ -1,0 +1,40 @@
+.head-container{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: #FEC606;
+    align-items: center;
+    
+}
+
+h1{
+    text-shadow:
+  1px 1px 2px grey,
+  0 0 1em black,
+  0 0 0.2em black;
+}
+
+button {
+    height: fit-content;
+    padding: 5px 20px;
+    background-color: black;
+    color: #FEC606;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    position:relative
+}
+
+fa-icon{
+    position :absolute;
+    top: 0px;
+    right:80px;  
+    z-index: 1
+}
+span{
+    position: absolute;
+    top: 5px;
+    right:90px;
+    z-index: 2;
+    color: #FEC606;
+}
