@@ -17,18 +17,18 @@ export class MovieCard implements OnInit{
 
   movieId:number=0
   movie:Movie|null=null
-  buttonDisabled:boolean=false;
+  buttonDisabled:boolean=false
 
   ngOnInit(): void {
       this.movieId=this.route.snapshot.params['id']
       if(this.movieService.wishList.find(movie=>movie.id==this.movieId))
-        this.buttonDisabled=true;
+        this.buttonDisabled=true
        this.movieService.getMovieById(this.movieId).subscribe(
         Response=>this.movie=Response
       )}
 
   addToWishList(movie:Movie){
-    this.movieService.wishList.push(movie)  
-    this.buttonDisabled=true;  
+    this.movieService.wishList.push(movie)    
+    this.buttonDisabled=true
   }  
 }

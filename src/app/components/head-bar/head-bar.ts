@@ -2,8 +2,8 @@ import { Component, inject } from '@angular/core';
 import { Router } from '@angular/router';
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 import { faHeart } from '@fortawesome/free-solid-svg-icons'
-import { MovieService } from '../../services/movie-service';
 import { NgStyle } from '@angular/common';
+import { MovieService } from '../../services/movie-service';
 
 
 @Component({
@@ -22,10 +22,10 @@ export class HeadBar {
   }
 
   setHeartStyle(){
-    if(this.movieService.wishList.length){
+    if(this.movieService.wishList.length)
       return {'color':'red'}
-    } else{
+    else
       return
+  }
 }
 
-  }}
